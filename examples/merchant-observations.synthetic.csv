@@ -1,0 +1,4 @@
+store,seller_id,external_product_id,variant_id,product_url,title,payment_type,stock_status,observed_at,price_uzs,reference_price_uzs,campaign_start,campaign_source,displayed_discount_percent,region,region_basis,evidence
+Synthetic Training Merchant,Demo Retail,A57-EXAMPLE,gray-256,https://example.com/listings/a57,Samsung Galaxy A57 5G 8/256 GB kulrang yangi,cash,in_stock,2026-11-23T09:00:00+05:00,5000000,,,,,,,Fictional import-format example
+Synthetic Training Merchant,Demo Retail,A57-EXAMPLE,gray-256,https://example.com/listings/a57,Samsung Galaxy A57 5G 8/256 GB kulrang yangi,cash,in_stock,2026-12-02T09:00:00+05:00,4800000,6000000,2026-12-02T00:15:00+05:00,Fictional bulletin DEMO-01,20,,,Fictional import-format example
+

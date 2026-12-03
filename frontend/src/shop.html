@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="uz" data-workspace>
+<head>
+  <meta charset="utf-8">
+  <link rel="manifest" href="/app.webmanifest">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="O‘zbekistondagi do‘konlarda narx va mavjudlikni taqqoslang.">
+  <title>BozorAI · Narx qidiruvi</title>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/shop.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/shop.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Asosiy qismga o‘tish</a>
+  <div class="shell" data-workspace-layout>
+    <aside class="rail workspace-rail">
+      <div class="side-head">
+        <a href="/" class="wordmark"><span class="brand-mark" data-icon="pulse"></span>BozorAI</a>
+        <button id="toggle-nav" class="icon-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menyuni ochish"><span data-icon="layers"></span><span>Menyu</span></button>
+      </div>
+      <nav id="navigation" class="workspace-nav" aria-label="Asosiy menyu"></nav>
+    </aside>
+    <main class="work" id="main" tabindex="-1">
+      <header class="topline">
+        <span id="breadcrumb">Mahsulot qidiruvi</span>
+        <div class="topline-actions">
+          <button class="icon-button" type="button" data-density-toggle aria-label="Ixcham ko‘rinish" title="Ixcham ko‘rinish"></button>
+        </div>
+      </header>
+      <div class="content">
+        <div id="search-view">
+          <section class="search-header" aria-labelledby="title">
+            <h1 id="title">Narxlarni solishtirish</h1>
+            <form id="search-form" class="query" role="search">
+              <span data-icon="search"></span>
+              <label class="sr-only" for="q">Mahsulot modeli yoki do‘kon havolasi</label>
+              <input id="q" name="q" autocomplete="off" maxlength="500" minlength="2" placeholder="Model nomi yoki mahsulot havolasi" required>
+              <button type="submit" class="button primary">Qidirish</button>
+            </form>
+            <div class="examples" aria-label="Ommabop qidiruvlar">
+              <button type="button" data-example="Redmi A7 Pro 4/64 GB Mist Blue">Redmi A7 Pro</button>
+              <button type="button" data-example="Samsung Galaxy A57 8/256 GB Gray">Galaxy A57</button>
+              <button type="button" data-example="iPhone 16 128 GB">iPhone 16</button>
+            </div>
+          </section>
+          <nav class="browse" aria-label="Mahsulot toifalari">
+            <a class="browse-link" href="/shop?view=catalog&amp;category=phones"><span data-icon="phone"></span>Smartfonlar</a>
+            <a class="browse-link" href="/shop?view=catalog&amp;category=computers"><span data-icon="laptop"></span>Noutbuklar</a>
+            <a class="browse-link" href="/shop?view=catalog&amp;category=audio"><span data-icon="headphones"></span>Quloqchinlar</a>
+            <a class="browse-link" href="/shop?view=catalog&amp;category=appliances"><span data-icon="box"></span>Maishiy texnika</a>
+          </nav>
+          <div id="offer-picks" class="offer-picks" hidden></div>
+          <div id="variants" class="variant-switch" role="group" aria-label="Boshqa variantlar" hidden></div>
+          <div class="desk" id="desk">
+            <section id="results" aria-labelledby="result-title">
+              <header class="section-head">
+                <div><h2 id="result-title">Do‘konlardagi takliflar</h2><p id="result-note" role="status">Narxlar tekshirilmoqda…</p></div>
+                <div class="result-tools" id="tools" hidden>
+                  <label class="sr-only" for="retailer">Do‘kon</label>
+                  <select id="retailer"><option value="all">Barcha do‘konlar</option></select>
+                  <label class="sr-only" for="filter">Mavjudligi</label>
+                  <select id="filter"><option value="available">Sotuvda bor</option><option value="all">Barcha holatlar</option></select>
+                </div>
+              </header>
+              <div id="result-list"></div>
+              <section id="recordings" hidden aria-label="Saqlangan takliflar"></section>
+            </section>
+            <section id="detail" class="detail panel" aria-label="Narx tarixi" hidden></section>
+          </div>
+          <div class="catalog-links">
+            <a class="button" id="all-matches" hidden>Katalogdagi barcha mos takliflar</a>
+            <a class="button" id="related-catalog" hidden>O‘xshash mahsulotlar</a>
+          </div>
+          <details class="source-details" id="coverage">
+            <summary>Do‘konlar qamrovi</summary>
+            <div id="source-list" class="sources"></div>
+            <p>«Sahifa tekshirildi» — do‘kon bergan naqd narx. Narx va yetkazib berish shartlari hududga qarab o‘zgarishi mumkin.</p>
+          </details>
+        </div>
+        <section id="directory-view" hidden aria-labelledby="directory-title">
+          <header class="directory-head">
+            <div><p class="directory-kicker" id="directory-kicker" hidden>Katalog</p><h1 id="directory-title">Mahsulot katalogi</h1>
+              <p id="directory-description"></p></div>
+          </header>
+          <nav class="browse directory-tabs" aria-label="Katalog bo‘limlari">
+            <a class="browse-link" href="/shop?view=catalog" data-directory="catalog"><span data-icon="grid"></span>Katalog</a>
+            <a class="browse-link" href="/shop?view=deals" data-directory="deals"><span data-icon="down"></span>Narxi tushganlar</a>
+          </nav>
+          <nav id="directory-categories" class="category-links" aria-label="Mahsulot toifalari" hidden></nav>
+          <form class="directory-filters panel" id="directory-form" role="search" hidden>
+            <label class="directory-term">Katalogda qidirish<input id="directory-term" name="term" maxlength="100" type="search" placeholder="Nomi yoki modeli"></label>
+            <label>Toifa<select id="directory-category" name="category"><option value="">Barcha toifalar</option></select></label>
+            <label>Brend<select id="directory-brand" name="brand"><option value="">Barcha brendlar</option></select></label>
+            <label>Do‘kon<select id="directory-source" name="source"><option value="">Barcha do‘konlar</option></select></label>
+            <label class="catalog-sort">Saralash<select id="directory-sort" name="sort"><option value="">Mosligi</option><option value="low">Eng arzon</option><option value="high">Eng qimmat</option><option value="recent">So‘nggi tekshiruv</option></select></label>
+            <fieldset class="catalog-price"><legend>Narx, so‘m</legend><div><input id="directory-min" name="min" inputmode="numeric" pattern="[0-9]{1,12}" aria-label="Eng past narx" placeholder="Dan"><input id="directory-max" name="max" inputmode="numeric" pattern="[0-9]{1,12}" aria-label="Eng yuqori narx" placeholder="Gacha"></div></fieldset>
+            <button class="button primary" type="submit">Qidirish</button>
+          </form>
+          <div class="directory-caption">
+            <p id="directory-status" role="status"></p>
+            <a href="/shop?view=catalog" id="reset-directory" hidden>Filtrlarni tozalash</a>
+          </div>
+          <div id="directory-results"></div>
+          <nav id="directory-pages" class="directory-pages" aria-label="Katalog sahifalari" hidden></nav>
+        </section>
+        <section id="watch-view" hidden aria-labelledby="watch-title">
+          <header class="watch-header">
+            <div><h1 id="watch-title">Kuzatuv ro‘yxati</h1><p>Saqlangan sotuvchi takliflari va maqsad narxlari.</p></div>
+            <button id="refresh-watch" class="button" type="button"><span data-icon="refresh"></span>Narxlarni tekshirish</button>
+          </header>
+          <p id="watch-note" class="inline-note" role="status"></p>
+          <div id="watch-content"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <dialog id="alert-dialog" aria-labelledby="alert-title">
+    <form id="alert-form">
+      <div class="dialog-head"><h2 id="alert-title">Maqsad narxini belgilash</h2><button type="button" id="close-alert" class="icon-button" aria-label="Yopish"><span data-icon="close"></span></button></div>
+      <p id="alert-offer"></p>
+      <label for="target-price">Maqsad narxi, so‘m</label>
+      <input type="number" id="target-price" min="1" max="1000000000000" step="1" required>
+      <p class="help">Ilova ishlayotganida ulangan do‘konlar narxi har 15 daqiqada tekshiriladi. Natija kuzatuv ro‘yxatida ko‘rinadi.</p>
+      <p id="alert-error" class="error-text" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="button remove-target" id="remove-target" hidden>O‘chirish</button><button type="button" class="button" id="cancel-alert">Bekor qilish</button><button type="submit" class="button primary" id="save-alert">Saqlash</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

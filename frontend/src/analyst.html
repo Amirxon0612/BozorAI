@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uz-Latn" data-workspace>
+<head>
+  <meta charset="utf-8">
+  <link rel="manifest" href="/app.webmanifest">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="O‘zbekiston do‘konlaridan mahsulot qidiring va narxlarni solishtiring.">
+  <title>BozorAI · Bosh sahifa</title>
+  <link rel="stylesheet" href="/inter.css">
+  <link rel="stylesheet" href="/analyst.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/analyst.js"></script>
+</head>
+<body class="analyst-workspace" data-workspace-layout>
+  <a href="#main" class="skip">Asosiy qismga o‘tish</a>
+  <aside class="sidebar workspace-rail">
+    <div class="side-head">
+      <a class="brand" href="/" aria-label="BozorAI, bosh sahifa"><span data-icon="pulse"></span>BozorAI</a>
+      <button id="toggle-nav" class="icon-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menyuni ochish"><span data-icon="layers"></span><span>Menyu</span></button>
+    </div>
+    <nav id="navigation" class="workspace-nav" aria-label="Asosiy menyu"></nav>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar">
+      <p id="breadcrumb">Bosh sahifa</p>
+      <div class="topbar-settings"><label id="mode-control" class="mode-label" hidden><span id="mode-label" class="sr-only">Ma’lumotlar to‘plami</span><select id="mode" disabled>
+        <option value="observed">Kuzatilgan ma’lumotlar</option>
+        <option value="demo">Demo ma’lumotlari</option>
+      </select></label>
+      </div>
+    </header>
+    <div class="content">
+      <p id="dataset-state" class="dataset-state" hidden></p>
+      <div id="page" aria-busy="true"></div>
+      <p id="notice" class="sr-only" role="status">Sahifa yuklanmoqda…</p>
+    </div>
+  </main>
+</body>
+</html>

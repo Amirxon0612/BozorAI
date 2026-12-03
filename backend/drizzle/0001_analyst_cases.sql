@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS pilot_cases (
+  id TEXT PRIMARY KEY,
+  payload TEXT NOT NULL
+);

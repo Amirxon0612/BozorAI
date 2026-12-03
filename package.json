@@ -1,0 +1,29 @@
+{
+  "name": "bozorai",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["frontend", "backend"],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env local.mjs",
+    "build": "npm run build --workspace @bozorai/frontend",
+    "dev:frontend": "npm run start --workspace @bozorai/frontend",
+    "dev:backend": "npm run start --workspace @bozorai/backend",
+    "check": "node --test",
+    "seed": "node backend/scripts/seed-demo.mjs",
+    "index:shops": "node backend/scripts/index-shops.mjs",
+    "shop:smoke": "node scripts/shop-smoke.mjs",
+    "browser:smoke": "node scripts/browser-smoke.mjs",
+    "analyst:smoke": "node scripts/analyst-smoke.mjs",
+    "judge:run": "node --env-file-if-exists=.env scripts/judge-run.mjs",
+    "judge:smoke": "node scripts/judge-smoke.mjs",
+    "matcher:train": "node backend/scripts/train-matcher.mjs",
+    "models:smoke": "node backend/scripts/model-smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "BozorAI",
+  "short_name": "BozorAI",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#efeeec",
+  "theme_color": "#b8192a",
+  "icons": [
+    {
+      "src": "/bozorai-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/bozorai-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "share_target": {
+    "action": "/share/discount",
+    "method": "GET",
+    "params": {
+      "url": "url",
+      "text": "text",
+      "title": "title"
+    }
+  }
+}

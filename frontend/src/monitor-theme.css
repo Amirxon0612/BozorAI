@@ -1,0 +1,77 @@
+/* The monitoring workspace shares the storefront’s visual tokens. */
+:root {
+  --paper: var(--surface);
+  --stroke: var(--line);
+  --quiet: var(--muted);
+  --green: var(--accent);
+  --green-dark: var(--accent);
+  --mint: var(--accent-wash);
+  --amber: var(--alert);
+  --gold: var(--alert-wash);
+  --blue: var(--info);
+  --night: var(--nav);
+  font-family: var(--body);
+}
+:focus-visible { outline-color: var(--focus) }
+h1, h2, h3, .wordmark, .metric b, .focus-price { font-family: var(--display) }
+h1 { font-size: var(--text-display); font-weight: 680; letter-spacing: -.045em }
+h2 { font-size: var(--text-lg); font-weight: 660 }
+.skip { position: fixed; z-index: 5; top: var(--space-2); left: var(--space-2); padding: var(--space-2); background: var(--surface); transform: translateY(-160%) }
+.skip:focus { transform: none }
+.sidebar { background: var(--nav); border-color: var(--nav-line); color: var(--nav-ink); padding: var(--space-5) var(--space-3) var(--space-4) }
+.wordmark, .brand-ai { color: var(--nav-ink) }
+.wordmark { font-size: 1.42rem }
+.brand-icon { width: 32px; height: 32px; color: #a5e8c0; background: #85d5aa20; border: 1px solid #81b7a066; border-radius: var(--radius) }
+.brand-icon svg { width: 21px; height: 21px }
+.sidebar small, .sidebar nav a { color: var(--nav-muted) }
+.sidebar nav a { border-radius: var(--radius); padding: var(--space-2); }
+.sidebar nav a:hover, .sidebar nav a[aria-current="page"] { background: var(--nav-selected); color: var(--nav-ink); border-color: var(--nav-line) }
+.sidebar-bottom { border-color: var(--nav-line) }
+.topbar { min-height: 56px; background: var(--surface) }
+.top-controls { gap: var(--space-2); flex-wrap: wrap; justify-content: end }
+.switcher, .periods { background: var(--subtle); border-color: var(--line); border-radius: var(--radius) }
+.switcher button, .periods button { border-radius: var(--space-1) }
+.switcher button[aria-pressed="true"], .periods button[aria-pressed="true"] { background: var(--surface); color: var(--accent); box-shadow: none }
+.button, .field, .compare-item { background: var(--surface); border-color: var(--line-strong); border-radius: var(--radius) }
+.button { min-height: 36px }
+.button:hover { background: var(--subtle) }
+.button-primary { color: var(--accent-ink); background: var(--accent); border-color: var(--accent) }
+.button-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover) }
+.button-danger { color: var(--up) }
+.button-quiet { border-color: transparent; color: var(--accent) }
+.icon-button { width: 36px; padding: 6px }
+.icon-button[aria-pressed="true"] { color: var(--accent); background: var(--accent-wash) }
+.metric, .panel, .market-index, .source-card, .alert-card, .review-item, .review-side, .data-banner, .note, .notice, .empty { border-radius: var(--radius-lg); box-shadow: none }
+.tile-icon, .source-mark, .pill { border-radius: var(--radius) }
+.alert-card { background: var(--raised); border-color: var(--line) }
+.alert-card:hover { border-color: var(--line-strong) }
+.pill, .note, .notice { color: var(--accent); background: var(--accent-wash); border-color: var(--line) }
+.pill.amber, .notice.amber, .data-banner { color: var(--alert); background: var(--alert-wash); border-color: var(--line) }
+.pill.blue, .tone-blue, .data-banner.observed, .source-card:nth-child(2n) .source-mark { color: var(--info); background: var(--info-wash); border-color: var(--line) }
+.pill.gray, .tone-gray, .empty, .review-side { color: var(--muted); background: var(--subtle); border-color: var(--line) }
+.notice.error { color: var(--up); background: var(--up-wash); border-color: var(--line) }
+.table-wrap { max-height: 58vh; overflow: auto; scrollbar-color: var(--line-strong) var(--subtle) }
+.table-wrap:focus-visible { outline-offset: -3px }
+table { border-collapse: separate; border-spacing: 0 }
+th { position: sticky; top: 0; z-index: 1; color: var(--muted); background: var(--subtle) }
+td { padding-block: var(--row-space); border-color: var(--line) }
+.offer-row.active, tbody tr:hover { background: var(--accent-wash) }
+.forecast-band { fill: var(--info-wash) }
+.forecast-line { stroke: var(--info) }
+.history-toolbar { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-2) }
+.range-switcher { display: flex; gap: 1px; padding: 2px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--subtle) }
+.range-switcher button { padding: 5px 7px; border: 1px solid transparent; border-radius: var(--space-1); background: transparent; color: var(--muted); font-size: var(--text-xs); font-weight: 600 }
+.range-switcher button[aria-pressed="true"] { border-color: var(--line); background: var(--surface); color: var(--accent) }
+.price-trend { display: inline-flex; align-items: center; gap: var(--space-1); padding: 3px 6px; border-radius: var(--radius); color: var(--muted); background: var(--subtle); font-size: var(--text-xs); font-weight: 600 }
+.price-trend.up { color: var(--up); background: var(--up-wash) }
+.price-trend.down { color: var(--down); background: var(--down-wash) }
+.price-trend svg { width: 14px; height: 14px }
+[data-theme="dark"] .market-index { background: var(--raised); border: 1px solid var(--line) }
+@media (max-width: 850px) {
+  .sidebar { padding: var(--space-2) var(--space-3); flex-wrap: wrap }
+  .sidebar nav { flex: 1; min-width: 0 }
+}
+@media (max-width: 390px) {
+  .topbar { padding-inline: var(--space-2) }
+  .topbar .button-primary { padding-inline: var(--space-2) }
+}

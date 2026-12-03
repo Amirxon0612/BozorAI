@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-workspace>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare marketplace offers and trace price changes to their evidence.">
+  <title>BozorAI · Market intelligence</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/monitor-theme.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace-main">Skip to main content</a>
+  <div class="layout" data-workspace-layout>
+    <aside class="sidebar workspace-rail" aria-label="Workspace">
+      <div class="side-head">
+        <a class="wordmark" href="/"><span class="brand-icon" data-icon="pulse"></span>BozorAI</a>
+        <button id="toggle-nav" class="icon-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span data-icon="layers"></span><span>Menu</span></button>
+      </div>
+      <nav id="navigation" class="workspace-nav" aria-label="Main navigation">
+        <div class="workspace-nav-group" data-monitor-tools>
+          <p>Monitoring tools</p>
+          <a href="#overview" data-page="overview"><span data-icon="grid"></span>Overview</a>
+          <a href="#compare" data-page="compare"><span data-icon="compare"></span>Compare products</a>
+          <a hidden href="#review" data-page="review" data-admin-tool><span data-icon="layers"></span>Matching review</a>
+          <a hidden href="#data" data-page="data" data-admin-tool><span data-icon="database"></span>Data &amp; models</a>
+        </div>
+      </nav>
+    </aside>
+    <main id="workspace-main" tabindex="-1">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span><strong id="breadcrumb">Overview</strong></div>
+        <div class="top-controls">
+          <div class="switcher" aria-label="Dataset"><button id="observed-mode" type="button" aria-pressed="false">Observed</button><button id="demo-mode" type="button" aria-pressed="false">Demo</button></div>
+          <a hidden href="#data" class="button button-primary" data-admin-tool><span data-icon="upload"></span>Manage data</a>
+          <button type="button" class="button icon-button" data-density-toggle aria-label="Compact tables" title="Compact tables"></button>
+        </div>
+      </header>
+      <div class="workspace">
+        <div id="dataset-banner" class="data-banner" hidden></div>
+        <div id="page" aria-live="polite"><div class="panel loading">Loading workspace…</div></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

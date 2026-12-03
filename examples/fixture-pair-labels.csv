@@ -1,0 +1,28 @@
+family,split,left_title,right_title,label
+galaxy-a56,train,Samsung Galaxy A56 5G 8/256 GB qora yangi,Самсунг Галакси A56 5G 8/256 ГБ чёрный новый,match
+galaxy-a56,train,Samsung Galaxy A56 5G 8/256 GB black new,Samsung Galaxy A56 5G 8/128 GB black new,different
+galaxy-a56,train,Samsung Galaxy A56 5G 8/256 GB qora yangi,Чехол для Samsung Galaxy A56 5G 8/256 ГБ чёрный,different
+iphone-16,train,Apple iPhone 16 128 GB oq yangi,Айфон 16 128 ГБ белый новый,match
+iphone-16,train,Apple iPhone 16 128 GB white new,Apple iPhone 16 Pro 128 GB white new,different
+iphone-16,train,iPhone 16 128 GB oq yangi,iPhone 16 256 GB oq yangi,different
+redmi-note-14,train,Xiaomi Redmi Note 14 4G 8/256 GB qora yangi,Сяоми Редми Note 14 4G 8/256 ГБ чёрный новый,match
+redmi-note-14,train,Xiaomi Redmi Note 14 4G 8/256 GB black new,Xiaomi Redmi Note 14 5G 8/256 GB black new,different
+redmi-note-14,train,Xiaomi Redmi Note 14 4G 8/256 GB qora yangi,Xiaomi Redmi Note 14 Pro 4G 8/256 GB qora yangi,different
+galaxy-a36,validation,Samsung Galaxy A36 5G 8/256 GB blue new,Самсунг Галакси A36 5G 8/256 ГБ синий новый,match
+galaxy-a36,validation,Samsung Galaxy A36 5G 8/256 GB qora yangi,Samsung Galaxy A36 5G 8/256 GB oq yangi,different
+galaxy-a36,validation,Samsung Galaxy A36 5G 8/256 GB oq yangi,Samsung Galaxy A36 5G 8/256 GB white refurbished,different
+iphone-15,validation,Apple iPhone 15 256 GB qora yangi,Айфон 15 256 ГБ чёрный новый,match
+iphone-15,validation,Apple iPhone 15 128 GB oq yangi,iPhone 15 Plus 128 GB oq yangi,different
+iphone-15,validation,Apple iPhone 15 128 GB black new,iPhone 15 128 GB black,different
+galaxy-a17,test,Samsung Galaxy A17 5G 6/128 GB qora yangi,Самсунг A17 5G 6/128 ГБ чёрный новый,match
+galaxy-a17,test,Samsung A17 5G 6/128 GB black new,Samsung A17 4G 6/128 GB black new,different
+galaxy-a17,test,Samsung A17 5G 6/128 GB black new,Samsung A17 5G 6/128 GB black new SIM card,match
+galaxy-a17,test,Samsung Galaxy A17 5G 6/128 GB qora yangi,Самсунг A17 5G 128 ГБ чёрный новый,match
+galaxy-a17,test,Samsung A17 5G 6/128 GB black,Чехол Samsung A17 5G 6/128 ГБ чёрный,different
+iphone-17,test,Apple iPhone 17 256 GB white new,Айфон 17 256 ГБ белый новый,match
+iphone-17,test,Apple iPhone 17 256 GB oq yangi,Apple iPhone 17 Pro 256 GB oq yangi,different
+iphone-17,test,Apple iPhone 17 256 GB black new,iPhone 17 128 GB black new,different
+galaxy-s25,test,Samsung Galaxy S25 5G 12/256 GB qora yangi,Самсунг Галакси S25 5G 12/256 ГБ чёрный новый,match
+galaxy-s25,test,Samsung Galaxy S25 5G 12/256 GB blue new,Samsung Galaxy S25 Ultra 5G 12/256 GB blue new,different
+galaxy-s25,test,Samsung Galaxy S25 5G 12/256 GB black new,Samsung Galaxy S25 5G 12/512 GB black new,different
+galaxy-s25,test,Samsung Galaxy S25 5G 12/256 GB oq yangi,Samsung Galaxy S25 5G 12/256 GB white refurbished,different

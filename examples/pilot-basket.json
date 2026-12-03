@@ -1,0 +1,11 @@
+{
+  "version": "committee-pilot-example-v1",
+  "variants": [
+    {
+      "id": "a57-gray-256",
+      "title": "Samsung Galaxy A57 5G · 8/256 GB · kulrang",
+      "networkSource": "https://www.samsung.com/uz_uz/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafsoz/",
+      "attributes": { "brand": "samsung", "model": "a57", "network": "5g", "storage": "256", "ram": "8", "color": "gray" }
+    }
+  ]
+}

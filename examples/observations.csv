@@ -1,0 +1,2 @@
+store,seller_id,external_product_id,variant_id,product_url,title,brand,model_number,gtin,attributes_json,price_uzs,reference_price_uzs,shipping_uzs,payment_type,stock_status,observed_at
+Fictional Training Store,training-seller,training-a56,black-256,,Samsung Galaxy A56 8/256 GB qora,Samsung,A56,,"{""storage"":256,""ram"":8,""color"":""black"",""pack"":1,""condition"":""new""}","4 800 000","5 200 000",,cash,in_stock,2026-11-25T13:02:10+05:00

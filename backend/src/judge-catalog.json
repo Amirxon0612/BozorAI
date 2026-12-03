@@ -1,0 +1,64 @@
+[
+  {
+    "id": "a57-gray-256", "model": "a57", "color": "gray", "colorLabel": "Kulrang", "storage": "256", "ram": "8",
+    "manufacturer": "https://www.samsung.com/uz_uz/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafsoz/",
+    "urls": [
+      "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+      "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+      "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+      "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz"
+    ]
+  },
+  {
+    "id": "a57-navy-256", "model": "a57", "color": "navy", "colorLabel": "To‘q ko‘k", "storage": "256", "ram": "8",
+    "manufacturer": "https://www.samsung.com/uz_uz/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbfsoz/",
+    "urls": [
+      "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-awesome-navy",
+      "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+      "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz"
+    ]
+  },
+  {
+    "id": "a57-violet-256", "model": "a57", "color": "violet", "colorLabel": "Binafsha", "storage": "256", "ram": "8",
+    "manufacturer": "https://www.samsung.com/uz_ru/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-256gb-sm-a576bzvfsoz/",
+    "urls": [
+      "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-lilac",
+      "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+      "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz"
+    ]
+  },
+  {
+    "id": "a57-gray-128", "model": "a57", "color": "gray", "colorLabel": "Kulrang", "storage": "128", "ram": "8",
+    "manufacturer": "https://www.samsung.com/uz_uz/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaesoz/",
+    "urls": [
+      "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8128-gb-gray",
+      "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-128gb-gray-34988",
+      "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz"
+    ]
+  },
+  {
+    "id": "a37-gray-256", "model": "a37", "color": "gray", "colorLabel": "Kulrang", "storage": "256", "ram": "8",
+    "urls": [
+      "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a376e-a37-256gb-gray-34981",
+      "https://idea.uz/uz/product/11666-smartfon-samsung-galaxy-a37-8-256-gray-sm-a376ezagsoz"
+    ]
+  },
+  {
+    "id": "a56-olive-128", "model": "a56", "color": "olive", "colorLabel": "Zaytun", "storage": "128", "ram": "8",
+    "manufacturer": "https://www.samsung.com/uz_ru/smartphones/galaxy-a/galaxy-a56-5g-awesome-olive-128gb-sm-a566ezgasoz/",
+    "urls": [
+      "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+      "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+      "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive"
+    ]
+  },
+  {
+    "id": "a36-white-256", "model": "a36", "color": "white", "colorLabel": "Oq", "storage": "256", "ram": "8",
+    "urls": [
+      "https://asaxiy.uz/product/smartfon-samsung-galaxy-a36-5g-8256-awesome-white",
+      "https://olcha.uz/oz/product/view/samsung-galaxy-a36-5g-8256-gb-awsome-white",
+      "https://mediapark.uz/uz/products/view/smartfon-samsung-galaxy-a36-256gb-white-29576",
+      "https://idea.uz/uz/product/10709-smartfon-samsung-galaxy-a36-8-256gb-white"
+    ]
+  }
+]

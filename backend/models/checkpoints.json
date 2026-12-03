@@ -1,0 +1,14 @@
+{
+  "matching": {
+    "repo": "BAAI/bge-m3",
+    "revision": "80087bf0b7876bc948d3b5677706633f6c795fa2",
+    "files": ["config.json", "config_sentence_transformers.json", "modules.json", "sentence_bert_config.json", "1_Pooling/config.json", "sentencepiece.bpe.model", "special_tokens_map.json", "tokenizer.json", "tokenizer_config.json", "model.safetensors"],
+    "weight_bytes": 2271064456
+  },
+  "forecast": {
+    "repo": "amazon/chronos-bolt-small",
+    "revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+    "files": ["config.json", "model.safetensors"],
+    "weight_bytes": 190888824
+  }
+}

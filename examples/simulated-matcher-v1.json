@@ -1,0 +1,73 @@
+{
+  "version": "lexical-pairs-v1",
+  "simulated": true,
+  "datasetSHA256": "4bb35a67704665966e3c914cc8583b78cfe11a5e825c917ba9cc310c326a7122",
+  "weights": [
+    -2.9763526073716444,
+    0.10362028903225551,
+    -0.01910016483247316,
+    -0.7422799591997341,
+    1.885073952014144,
+    1.5072118226135036,
+    1.881824296298531,
+    -1.2094044963129886,
+    -0.7422799591997341,
+    0.36886856583142613,
+    1.4800170908625838,
+    0,
+    0
+  ],
+  "threshold": 0.7,
+  "origin": "Hand-authored synthetic examples, no merchant validation",
+  "report": {
+    "model": "lexical-pairs-v1",
+    "simulated": true,
+    "trainingPairs": 9,
+    "validationPairs": 6,
+    "threshold": 0.7,
+    "machine": {
+      "platform": "win32",
+      "release": "10.0.26300",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+      "node": "v26.14.0"
+    },
+    "rules": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.8,
+      "review": 1,
+      "reviewRate": 0.08333333333333333,
+      "families": 3,
+      "pairs": 12,
+      "milliseconds": 0.5667000000000044,
+      "error": {
+        "family": "galaxy-a17",
+        "left": "Samsung Galaxy A17 5G 6/128 GB qora yangi",
+        "right": "Самсунг A17 5G 128 ГБ чёрный новый",
+        "expected": "exact",
+        "outcome": "review"
+      }
+    },
+    "trained": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.8,
+      "review": 1,
+      "reviewRate": 0.08333333333333333,
+      "families": 3,
+      "pairs": 12,
+      "milliseconds": 1.1197000000000017,
+      "error": {
+        "family": "galaxy-a17",
+        "left": "Samsung Galaxy A17 5G 6/128 GB qora yangi",
+        "right": "Самсунг A17 5G 128 ГБ чёрный новый",
+        "expected": "exact",
+        "outcome": "review"
+      }
+    }
+  }
+}

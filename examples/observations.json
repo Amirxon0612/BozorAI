@@ -1,0 +1,19 @@
+{
+  "observations": [
+    {
+      "store":"Fictional Training Store",
+      "seller_id":"training-seller",
+      "external_product_id":"training-a56",
+      "variant_id":"black-256",
+      "title":"Самсунг Galaxy A56 8/256 ГБ чёрный",
+      "brand":"Samsung",
+      "model_number":"A56",
+      "attributes_json":{"storage":256,"ram":8,"color":"black","pack":1,"condition":"new"},
+      "price_uzs":"4 800 000",
+      "reference_price_uzs":"5 200 000",
+      "stock_status":"in_stock",
+      "payment_type":"cash",
+      "observed_at":"2026-11-25T13:02:10+05:00"
+    }
+  ]
+}

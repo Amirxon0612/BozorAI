@@ -1,0 +1,5136 @@
+{
+  "schema": "bozorai-live-judge-v1",
+  "createdAt": "2026-12-02T22:47:17.445Z",
+  "provenance": "Public retailer pages verified by the configured BozorAI adapters. Original prices and timestamps retained.",
+  "capture": {
+    "started": "2026-12-02T22:45:44.462Z",
+    "finished": "2026-12-02T22:45:50.132Z",
+    "checks": [
+      {
+        "url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "offerId": "30cc243b843e2a98b730eb82",
+        "stock": "in_stock",
+        "price": 599500000,
+        "observedAt": "2026-12-02T22:45:45.596Z"
+      },
+      {
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "offerId": "b88cdb452ec29190c50533a6",
+        "stock": "in_stock",
+        "price": 619900000,
+        "observedAt": "2026-12-02T22:45:45.684Z"
+      },
+      {
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "offerId": "b66d5b497425ad4dbf5adbdd",
+        "stock": "in_stock",
+        "price": 644400000,
+        "observedAt": "2026-12-02T22:45:46.130Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "offerId": "745341967c46b868ad0e863f",
+        "stock": "in_stock",
+        "price": 649900000,
+        "observedAt": "2026-12-02T22:45:46.546Z"
+      },
+      {
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+        "offerId": "ad348f3d244da371217adaf7",
+        "stock": "in_stock",
+        "price": 644400000,
+        "observedAt": "2026-12-02T22:45:46.629Z"
+      },
+      {
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-awesome-navy",
+        "offerId": "f02788c488866050592db6bb",
+        "stock": "in_stock",
+        "price": 619900000,
+        "observedAt": "2026-12-02T22:45:46.862Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "offerId": "11af115ad7ba00024c680864",
+        "stock": "in_stock",
+        "price": 649900000,
+        "observedAt": "2026-12-02T22:45:47.057Z"
+      },
+      {
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+        "offerId": "a18d4a941658b14e3ee306fe",
+        "stock": "in_stock",
+        "price": 644400000,
+        "observedAt": "2026-12-02T22:45:47.362Z"
+      },
+      {
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-lilac",
+        "offerId": "4f8fad14f1c32fb75a792d8f",
+        "stock": "in_stock",
+        "price": 619900000,
+        "observedAt": "2026-12-02T22:45:47.546Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "offerId": "ae6782d7009b2d139ecd8836",
+        "stock": "in_stock",
+        "price": 649900000,
+        "observedAt": "2026-12-02T22:45:47.738Z"
+      },
+      {
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-128gb-gray-34988",
+        "offerId": "2b97c5b06867684599e76677",
+        "stock": "in_stock",
+        "price": 598000000,
+        "observedAt": "2026-12-02T22:45:48.077Z"
+      },
+      {
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8128-gb-gray",
+        "offerId": "d22ca17a45053eab093f757b",
+        "stock": "in_stock",
+        "price": 577900000,
+        "observedAt": "2026-12-02T22:45:48.255Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/11666-smartfon-samsung-galaxy-a37-8-256-gray-sm-a376ezagsoz",
+        "offerId": "663bff72a9b2e735ea40ecf8",
+        "stock": "in_stock",
+        "price": 529900000,
+        "observedAt": "2026-12-02T22:45:48.476Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz",
+        "offerId": "4919168414a2221663a71fde",
+        "stock": "in_stock",
+        "price": 599900000,
+        "observedAt": "2026-12-02T22:45:48.557Z"
+      },
+      {
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a376e-a37-256gb-gray-34981",
+        "offerId": "ce627c8b25ef1a66b520ad3f",
+        "stock": "in_stock",
+        "price": 538100000,
+        "observedAt": "2026-12-02T22:45:48.714Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "offerId": "2cf444aedd3fbbf9d46fa86d",
+        "stock": "in_stock",
+        "price": 509900000,
+        "observedAt": "2026-12-02T22:45:48.947Z"
+      },
+      {
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "offerId": "e2ef92adb6d493b893a66c00",
+        "stock": "out_of_stock",
+        "price": 524900000,
+        "observedAt": "2026-12-02T22:45:49.178Z"
+      },
+      {
+        "url": "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+        "offerId": "e2a55aefbca2ae11dd5b8e84",
+        "stock": "preorder",
+        "price": 501100000,
+        "observedAt": "2026-12-02T22:45:49.293Z"
+      },
+      {
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-galaxy-a36-256gb-white-29576",
+        "error": "Sahifadagi konfiguratsiya tasdiqlanmadi."
+      },
+      {
+        "url": "https://olcha.uz/oz/product/view/samsung-galaxy-a36-5g-8256-gb-awsome-white",
+        "offerId": "6c420879ff606293dd561d5d",
+        "stock": "preorder",
+        "price": 469900000,
+        "observedAt": "2026-12-02T22:45:49.901Z"
+      },
+      {
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a36-5g-8256-awesome-white",
+        "offerId": "022b353f94e6918f20ac050d",
+        "stock": "out_of_stock",
+        "price": 487900000,
+        "observedAt": "2026-12-02T22:45:49.940Z"
+      },
+      {
+        "url": "https://idea.uz/uz/product/10709-smartfon-samsung-galaxy-a36-8-256gb-white",
+        "offerId": "49c4fe7a9ab126ebab148e2f",
+        "stock": "in_stock",
+        "price": 479900000,
+        "observedAt": "2026-12-02T22:45:50.121Z"
+      }
+    ]
+  },
+  "readings": [
+    {
+      "receivedAt": "2026-12-02T12:50:56.216Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:50:54.878Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:50:56.216Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:50:55.411Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:50:56.216Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:50:55.692Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:50:56.216Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:50:56.179Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:25.570Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:54:24.279Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:25.570Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:54:24.811Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:25.570Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:54:25.017Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:25.570Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:54:25.520Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:51.467Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "0c0ad9bceac238f7764731a0",
+        "variant_id": "10984",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "product_url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5099000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:54:49.690Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:51.467Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "0b6c9ff62d4c09e7214dafc6",
+        "variant_id": "77217",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5249000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T12:54:50.330Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:51.467Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "a2b3e470bfdf707a0fa677f7",
+        "variant_id": "535464",
+        "title": "Samsung Galaxy A56 5G 8/128 GB Olive",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5011000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T12:54:50.414Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:54:51.467Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "95993f92666b338bce92cacb",
+        "variant_id": "34993",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Dark Blue",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "blue",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:54:51.024Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:47.858Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:55:45.727Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:47.858Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:55:46.318Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:47.858Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:55:46.408Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:47.858Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:55:47.821Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:54.202Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "0c0ad9bceac238f7764731a0",
+        "variant_id": "10984",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "product_url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5099000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T12:55:52.069Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:54.202Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "0b6c9ff62d4c09e7214dafc6",
+        "variant_id": "77217",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5249000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T12:55:52.380Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T12:55:54.202Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "a2b3e470bfdf707a0fa677f7",
+        "variant_id": "535464",
+        "title": "Samsung Galaxy A56 5G 8/128 GB Olive",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5011000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T12:55:52.607Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:05:12.500Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:05:11.605Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:05:12.500Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:05:12.178Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:05:12.500Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:05:12.240Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:05:12.500Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:05:12.452Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:30.577Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:29.629Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:42.928Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "c4d39cdb936760dac8e99ef3",
+        "variant_id": "12115",
+        "title": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:29.836Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:42.928Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "eed8437f84f9bbf45c2234c3",
+        "variant_id": "12220",
+        "title": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:29.851Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:30.577Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:30.198Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:30.577Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:30.493Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:30.577Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:30.547Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:42.928Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "95993f92666b338bce92cacb",
+        "variant_id": "34993",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Dark Blue",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "blue",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:42.004Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:17:42.928Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "6c05120d4201e471da552afd",
+        "variant_id": "34995",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Violet",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:17:42.877Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:39:10.703Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:39:09.177Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:39:10.703Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:39:09.755Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:39:10.703Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:39:10.056Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:39:10.703Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:39:10.658Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:42:35.911Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:42:35.194Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:42:35.911Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:42:35.703Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:42:35.911Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:42:35.767Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T13:42:35.911Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T13:42:35.867Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:00:11.932Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:00:10.637Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:00:11.932Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:00:11.245Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:00:11.932Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:00:11.518Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:00:11.932Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:00:11.866Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:06:35.052Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:06:33.916Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:06:35.052Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:06:34.567Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:06:35.052Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:06:34.661Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:06:35.052Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:06:35.002Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:09:31.939Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:09:31.127Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:09:31.939Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:09:31.649Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:09:31.939Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:09:31.833Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T14:09:31.939Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T14:09:31.906Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:22:02.955Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:22:01.400Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:23:50.019Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "eed8437f84f9bbf45c2234c3",
+        "variant_id": "12220",
+        "title": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:22:01.975Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:23:54.050Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "c4d39cdb936760dac8e99ef3",
+        "variant_id": "12115",
+        "title": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:22:01.996Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:22:02.955Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:22:02.159Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:22:02.955Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:22:02.284Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:22:02.955Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:22:02.905Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:23:54.050Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "6c05120d4201e471da552afd",
+        "variant_id": "34995",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Violet",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:23:54.011Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:24:09.165Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "0c0ad9bceac238f7764731a0",
+        "variant_id": "10984",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "product_url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5099000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:24:02.583Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:24:09.165Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "0b6c9ff62d4c09e7214dafc6",
+        "variant_id": "77217",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "price_uzs": 5249000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:24:02.745Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:31:33.231Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:31:32.521Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:31:33.231Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:31:32.987Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:31:33.231Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:31:33.096Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:31:33.231Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:31:33.129Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:39:59.405Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:39:59.280Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:39:59.461Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:39:59.412Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:00.555Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "part": "sm-a576bzafsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:00.548Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:00.834Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "7fd9e47ab6cd3c891a982272",
+        "variant_id": "96483",
+        "title": "Samsung Galaxy A57 8/256 GB, Awesome Navy",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-awesome-navy",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:00.806Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:01.155Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "eed8437f84f9bbf45c2234c3",
+        "variant_id": "12220",
+        "title": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "part": "sm-a576bdbfsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:01.148Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:01.856Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "d6528495c5176a9b3451c08b",
+        "variant_id": "96220",
+        "title": "Samsung Galaxy A57 8/256 GB, Lilac",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-lilac",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:01.834Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:02.045Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "c4d39cdb936760dac8e99ef3",
+        "variant_id": "12115",
+        "title": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "part": "sm-a576bzvfsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:02.037Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:02.778Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "655dd3051096fb666ecc9ddc",
+        "variant_id": "96217",
+        "title": "Samsung Galaxy A57 8/128 GB Gray smarfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8128-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5779000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:02.750Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:02.924Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "9bd68c832a25032dc86c0ae2",
+        "variant_id": "34988",
+        "title": "Smartfon Samsung Galaxy A57 128 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-128gb-gray-34988",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 5980000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:02.874Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:03.157Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "6b4b988f44bc1b2891e05ced",
+        "variant_id": "12122",
+        "title": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+        "product_url": "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "part": "sm-a576bzaesoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5999000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:03.149Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:03.186Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "d72625a6b273abec5b113984",
+        "variant_id": "12118",
+        "title": "Galaxy A37 8/256 Gray (SM-A376EZAGSOZ)",
+        "product_url": "https://idea.uz/uz/product/11666-smartfon-samsung-galaxy-a37-8-256-gray-sm-a376ezagsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a37",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "part": "sm-a376ezagsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5299000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:03.177Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:03.971Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "07ed1c89f929e5dd76b16ad7",
+        "variant_id": "34981",
+        "title": "Smartfon Samsung Galaxy A37 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a376e-a37-256gb-gray-34981",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a37",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 5381000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:03.924Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:04.138Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "0c0ad9bceac238f7764731a0",
+        "variant_id": "10984",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "product_url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5099000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:04.131Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:04.443Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "0b6c9ff62d4c09e7214dafc6",
+        "variant_id": "77217",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5249000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:40:04.410Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:04.549Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "a2b3e470bfdf707a0fa677f7",
+        "variant_id": "535464",
+        "title": "Samsung Galaxy A56 5G 8/128 GB Olive",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5011000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:40:04.538Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:05.131Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "6296f28476a9675329295d6c",
+        "variant_id": "535479",
+        "title": "Samsung Galaxy A36 5G 8/256 GB White",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a36-5g-8256-gb-awsome-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4699000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:40:05.111Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:05.223Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "a1fdfa58b0a8628b0764d603",
+        "variant_id": "77137",
+        "title": "Samsung Galaxy A36 5G 8/256 Awesome White Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a36-5g-8256-awesome-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4879000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:40:05.206Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:40:05.368Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "365998da1b484730600b82a3",
+        "variant_id": "10977",
+        "title": "Smartfon Samsung Galaxy A36 8/256gb White",
+        "product_url": "https://idea.uz/uz/product/10709-smartfon-samsung-galaxy-a36-8-256gb-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4799000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:40:05.362Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:06.726Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:06.644Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:06.820Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:06.765Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:07.307Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:07.260Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:07.596Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "part": "sm-a576bzafsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:07.585Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:07.853Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "95993f92666b338bce92cacb",
+        "variant_id": "34993",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Dark Blue",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:07.804Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:07.913Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "7fd9e47ab6cd3c891a982272",
+        "variant_id": "96483",
+        "title": "Samsung Galaxy A57 8/256 GB, Awesome Navy",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-awesome-navy",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:07.864Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:08.110Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "eed8437f84f9bbf45c2234c3",
+        "variant_id": "12220",
+        "title": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "part": "sm-a576bdbfsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:08.101Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:08.468Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "6c05120d4201e471da552afd",
+        "variant_id": "34995",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Violet",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:08.441Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:08.708Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "d6528495c5176a9b3451c08b",
+        "variant_id": "96220",
+        "title": "Samsung Galaxy A57 8/256 GB, Lilac",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-lilac",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:08.688Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:08.870Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "c4d39cdb936760dac8e99ef3",
+        "variant_id": "12115",
+        "title": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "part": "sm-a576bzvfsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:08.862Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:09.158Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "9bd68c832a25032dc86c0ae2",
+        "variant_id": "34988",
+        "title": "Smartfon Samsung Galaxy A57 128 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-128gb-gray-34988",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 5980000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:09.120Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:09.355Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "655dd3051096fb666ecc9ddc",
+        "variant_id": "96217",
+        "title": "Samsung Galaxy A57 8/128 GB Gray smarfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8128-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5779000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:09.337Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:09.535Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "6b4b988f44bc1b2891e05ced",
+        "variant_id": "12122",
+        "title": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+        "product_url": "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "part": "sm-a576bzaesoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5999000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:09.529Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:09.581Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "d72625a6b273abec5b113984",
+        "variant_id": "12118",
+        "title": "Galaxy A37 8/256 Gray (SM-A376EZAGSOZ)",
+        "product_url": "https://idea.uz/uz/product/11666-smartfon-samsung-galaxy-a37-8-256-gray-sm-a376ezagsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a37",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "part": "sm-a376ezagsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5299000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:09.574Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:09.852Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "07ed1c89f929e5dd76b16ad7",
+        "variant_id": "34981",
+        "title": "Smartfon Samsung Galaxy A37 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a376e-a37-256gb-gray-34981",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a37",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 5381000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:09.810Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:10.043Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "0c0ad9bceac238f7764731a0",
+        "variant_id": "10984",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "product_url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5099000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:10.037Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:10.391Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "0b6c9ff62d4c09e7214dafc6",
+        "variant_id": "77217",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5249000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:43:10.372Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:10.491Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "a2b3e470bfdf707a0fa677f7",
+        "variant_id": "535464",
+        "title": "Samsung Galaxy A56 5G 8/128 GB Olive",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5011000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:43:10.462Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:11.111Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "6296f28476a9675329295d6c",
+        "variant_id": "535479",
+        "title": "Samsung Galaxy A36 5G 8/256 GB White",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a36-5g-8256-gb-awsome-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4699000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:43:11.087Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:11.146Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "a1fdfa58b0a8628b0764d603",
+        "variant_id": "77137",
+        "title": "Samsung Galaxy A36 5G 8/256 Awesome White Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a36-5g-8256-awesome-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4879000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:43:11.120Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:43:11.310Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "365998da1b484730600b82a3",
+        "variant_id": "10977",
+        "title": "Smartfon Samsung Galaxy A36 8/256gb White",
+        "product_url": "https://idea.uz/uz/product/10709-smartfon-samsung-galaxy-a36-8-256gb-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4799000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:43:11.303Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:45.674Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "c8477b6a6597a6964958f1e1",
+        "variant_id": "592687",
+        "title": "Samsung Galaxy A57 Gray 8/256 GB",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a57-gray-256-gb",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 5995000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:45.596Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:45.732Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "1d33df55e3d98b2c59a62a01",
+        "variant_id": "96219",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:45.684Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:46.169Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "d7b7535b82d80c980033028e",
+        "variant_id": "34994",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:46.130Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:46.559Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "5e9bb61772e50068a07c65c6",
+        "variant_id": "12119",
+        "title": "Galaxy A57 8/256 Gray (SM-A576BZAFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11667-smartfon-samsung-galaxy-a57-8-256-gray-sm-a576bzafsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "part": "sm-a576bzafsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": "6.7",
+          "battery": "5000"
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:46.546Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:46.668Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "95993f92666b338bce92cacb",
+        "variant_id": "34993",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Dark Blue",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:46.629Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:46.879Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "7fd9e47ab6cd3c891a982272",
+        "variant_id": "96483",
+        "title": "Samsung Galaxy A57 8/256 GB, Awesome Navy",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-awesome-navy",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:46.862Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:47.063Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "eed8437f84f9bbf45c2234c3",
+        "variant_id": "12220",
+        "title": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "navy",
+          "part": "sm-a576bdbfsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:47.057Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:47.408Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "6c05120d4201e471da552afd",
+        "variant_id": "34995",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Violet",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 6444000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:47.362Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:47.577Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "d6528495c5176a9b3451c08b",
+        "variant_id": "96220",
+        "title": "Samsung Galaxy A57 8/256 GB, Lilac",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-lilac",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6199000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:47.546Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:47.748Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "c4d39cdb936760dac8e99ef3",
+        "variant_id": "12115",
+        "title": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+        "product_url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "256",
+          "color": "violet",
+          "part": "sm-a576bzvfsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 6499000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:47.738Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:48.115Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "9bd68c832a25032dc86c0ae2",
+        "variant_id": "34988",
+        "title": "Smartfon Samsung Galaxy A57 128 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-128gb-gray-34988",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 5980000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:48.077Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:48.270Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "655dd3051096fb666ecc9ddc",
+        "variant_id": "96217",
+        "title": "Samsung Galaxy A57 8/128 GB Gray smarfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8128-gb-gray",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5779000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:48.255Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:48.486Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "d72625a6b273abec5b113984",
+        "variant_id": "12118",
+        "title": "Galaxy A37 8/256 Gray (SM-A376EZAGSOZ)",
+        "product_url": "https://idea.uz/uz/product/11666-smartfon-samsung-galaxy-a37-8-256-gray-sm-a376ezagsoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a37",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "part": "sm-a376ezagsoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5299000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:48.476Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:48.564Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "6b4b988f44bc1b2891e05ced",
+        "variant_id": "12122",
+        "title": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+        "product_url": "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a57",
+          "ram": "8",
+          "storage": "128",
+          "color": "gray",
+          "part": "sm-a576bzaesoz",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5999000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:48.557Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:48.764Z",
+      "raw": {
+        "store": "MediaPark",
+        "seller_id": "Mediapark",
+        "external_product_id": "07ed1c89f929e5dd76b16ad7",
+        "variant_id": "34981",
+        "title": "Smartfon Samsung Galaxy A37 256 GB Gray",
+        "product_url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a376e-a37-256gb-gray-34981",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a37",
+          "ram": "8",
+          "storage": "256",
+          "color": "gray",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "Operativ xotira:8 GB",
+        "price_uzs": 5381000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:48.714Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:48.956Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "0c0ad9bceac238f7764731a0",
+        "variant_id": "10984",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "product_url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5099000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:48.947Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:49.208Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "0b6c9ff62d4c09e7214dafc6",
+        "variant_id": "77217",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5249000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:45:49.178Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:49.316Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "a2b3e470bfdf707a0fa677f7",
+        "variant_id": "535464",
+        "title": "Samsung Galaxy A56 5G 8/128 GB Olive",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a56-5g-8128-gb-awesome-olive",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a56",
+          "ram": "8",
+          "storage": "128",
+          "color": "olive",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 5011000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:45:49.293Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:49.923Z",
+      "raw": {
+        "store": "Olcha",
+        "seller_id": "Olcha",
+        "external_product_id": "6296f28476a9675329295d6c",
+        "variant_id": "535479",
+        "title": "Samsung Galaxy A36 5G 8/256 GB White",
+        "product_url": "https://olcha.uz/oz/product/view/samsung-galaxy-a36-5g-8256-gb-awsome-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4699000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:45:49.901Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:49.957Z",
+      "raw": {
+        "store": "Asaxiy",
+        "seller_id": "ASAXIY",
+        "external_product_id": "a1fdfa58b0a8628b0764d603",
+        "variant_id": "77137",
+        "title": "Samsung Galaxy A36 5G 8/256 Awesome White Smartfoni",
+        "product_url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a36-5g-8256-awesome-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "network": "5g",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4879000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "out_of_stock",
+        "observed_at": "2026-12-02T22:45:49.940Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    },
+    {
+      "receivedAt": "2026-12-02T22:45:50.128Z",
+      "raw": {
+        "store": "IDEA",
+        "seller_id": "IDEA",
+        "external_product_id": "365998da1b484730600b82a3",
+        "variant_id": "10977",
+        "title": "Smartfon Samsung Galaxy A36 8/256gb White",
+        "product_url": "https://idea.uz/uz/product/10709-smartfon-samsung-galaxy-a36-8-256gb-white",
+        "attributes_json": {
+          "brand": "samsung",
+          "model": "a36",
+          "ram": "8",
+          "storage": "256",
+          "color": "white",
+          "condition": "new",
+          "gtin": null,
+          "type": "device",
+          "sim": null,
+          "screen": null,
+          "battery": null
+        },
+        "spec_text": "",
+        "price_uzs": 4799000,
+        "reference_price_uzs": null,
+        "payment_type": "cash",
+        "stock_status": "in_stock",
+        "observed_at": "2026-12-02T22:45:50.121Z",
+        "evidence": "Cash price and stock listed on the public retailer product page."
+      }
+    }
+  ],
+  "traces": [
+    {
+      "id": "04abbc5b7568e30ea07a6f1e",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:54.532Z",
+      "a": {
+        "offerId": "4919168414a2221663a71fde",
+        "observationKey": "6f650bb79a263103bda677fd",
+        "sha256": "e110371995474fc1bd2e092eb18ac3c802c409dacc97c1188fdf3d5e5d7dc695",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz",
+        "observedAt": "2026-12-02T22:45:48.557Z",
+        "title": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "128",
+          "ram": "8",
+          "color": "gray",
+          "part": "sm-a576bzaesoz",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "b88cdb452ec29190c50533a6",
+        "observationKey": "ad6b45901373dd713c397ea4",
+        "sha256": "7c99f353aacad312216765cc6ad03978087acb8ec48ab67baba4060ef927a1cc",
+        "store": "Asaxiy",
+        "seller": "ASAXIY",
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "observedAt": "2026-12-02T22:45:45.684Z",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "gray",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 383.2344000000012,
+      "generatedTokens": 42,
+      "modelDecision": "different",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "128",
+          "b": "256"
+        },
+        {
+          "field": "color",
+          "a": "gray",
+          "b": "gray"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "128",
+              "quote": "8/128"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/128"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        },
+        "b": {
+          "source": "Samsung Galaxy A57 8/256 GB, Gray",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256 GB"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "8/128",
+          "b": "8/256 GB",
+          "aValue": "128",
+          "bValue": "256"
+        },
+        {
+          "field": "color",
+          "a": "Gray",
+          "b": "Gray",
+          "aValue": "gray",
+          "bValue": "gray"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [
+        "storage"
+      ],
+      "result": "different"
+    },
+    {
+      "id": "e4d886e8d0e0b93b89941c35",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:54.143Z",
+      "a": {
+        "offerId": "022b353f94e6918f20ac050d",
+        "observationKey": "b463d9fa9ba825c8e619ac1c",
+        "sha256": "8a37d539c8bfe7162352bd0ef8448c010a541482c0ae15b6e6dbcb0fd8bf2c54",
+        "store": "Asaxiy",
+        "seller": "ASAXIY",
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a36-5g-8256-awesome-white",
+        "observedAt": "2026-12-02T22:45:49.940Z",
+        "title": "Samsung Galaxy A36 5G 8/256 Awesome White Smartfoni",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a36",
+          "network": "5g",
+          "storage": "256",
+          "ram": "8",
+          "color": "white",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "49c4fe7a9ab126ebab148e2f",
+        "observationKey": "b855fa3e37817400d7013e6e",
+        "sha256": "a210c5dcea893096de9e4bde5b1667acdb50bc14c91f3c98ed6d878e1f7a97f7",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/10709-smartfon-samsung-galaxy-a36-8-256gb-white",
+        "observedAt": "2026-12-02T22:45:50.121Z",
+        "title": "Smartfon Samsung Galaxy A36 8/256gb White",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a36",
+          "storage": "256",
+          "ram": "8",
+          "color": "white",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 391.31440000000293,
+      "generatedTokens": 43,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "256",
+          "b": "256gb"
+        },
+        {
+          "field": "color",
+          "a": "white",
+          "b": "white"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Samsung Galaxy A36 5G 8/256 Awesome White Smartfoni",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a36",
+              "quote": "A36"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256"
+            },
+            "color": {
+              "value": "white",
+              "quote": "White"
+            },
+            "network": {
+              "value": "5g",
+              "quote": "5G"
+            }
+          }
+        },
+        "b": {
+          "source": "Smartfon Samsung Galaxy A36 8/256gb White",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a36",
+              "quote": "A36"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256gb"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256gb"
+            },
+            "color": {
+              "value": "white",
+              "quote": "White"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "8/256",
+          "b": "256gb",
+          "aValue": "256",
+          "bValue": "256"
+        },
+        {
+          "field": "color",
+          "a": "White",
+          "b": "White",
+          "aValue": "white",
+          "bValue": "white"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "review"
+    },
+    {
+      "id": "9db48b69b47970f2c53888a3",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:53.739Z",
+      "a": {
+        "offerId": "2cf444aedd3fbbf9d46fa86d",
+        "observationKey": "e14186a4e9569504c8fc93d2",
+        "sha256": "92cb0ecd1d772d7b8ece1768c0f552b6d7d8528ea9d4f48f5a7a0fa60c17c6bd",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/10711-smartfon-samsung-galaxy-a56-8-128gb-olive",
+        "observedAt": "2026-12-02T22:45:48.947Z",
+        "title": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a56",
+          "storage": "128",
+          "ram": "8",
+          "color": "olive",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "e2ef92adb6d493b893a66c00",
+        "observationKey": "e28ab3c396c25b49e041f8a2",
+        "sha256": "456733f5d416dac24a849e8cd1c835468d1ba0c5bab1cabd98a1f6dbd1440a27",
+        "store": "Asaxiy",
+        "seller": "ASAXIY",
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a56-5g-8128-awesome-olive",
+        "observedAt": "2026-12-02T22:45:49.178Z",
+        "title": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a56",
+          "network": "5g",
+          "storage": "128",
+          "ram": "8",
+          "color": "olive",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 509.8885999999984,
+      "generatedTokens": 62,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "128",
+          "b": "128"
+        },
+        {
+          "field": "model",
+          "a": "A56",
+          "b": "A56"
+        },
+        {
+          "field": "color",
+          "a": "olive",
+          "b": "olive"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Smartfon Samsung Galaxy A56 8/128gb Olive",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a56",
+              "quote": "A56"
+            },
+            "storage": {
+              "value": "128",
+              "quote": "8/128gb"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/128gb"
+            },
+            "color": {
+              "value": "olive",
+              "quote": "Olive"
+            }
+          }
+        },
+        "b": {
+          "source": "Samsung Galaxy A56 5G 8/128 Awesome Olive Smartfoni",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a56",
+              "quote": "A56"
+            },
+            "storage": {
+              "value": "128",
+              "quote": "8/128"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/128"
+            },
+            "color": {
+              "value": "olive",
+              "quote": "Olive"
+            },
+            "network": {
+              "value": "5g",
+              "quote": "5G"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "8/128gb",
+          "b": "8/128",
+          "aValue": "128",
+          "bValue": "128"
+        },
+        {
+          "field": "model",
+          "a": "A56",
+          "b": "A56",
+          "aValue": "a56",
+          "bValue": "a56"
+        },
+        {
+          "field": "color",
+          "a": "Olive",
+          "b": "Olive",
+          "aValue": "olive",
+          "bValue": "olive"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "same"
+    },
+    {
+      "id": "e9b85e8ed100d71e8c061c71",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:53.220Z",
+      "a": {
+        "offerId": "663bff72a9b2e735ea40ecf8",
+        "observationKey": "2c3bcc185819d563662734ae",
+        "sha256": "1a4284a240f17d388a4d96da82b3b39103dd0c6a35608ed1e3ecb1bf6b8df1f1",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/11666-smartfon-samsung-galaxy-a37-8-256-gray-sm-a376ezagsoz",
+        "observedAt": "2026-12-02T22:45:48.476Z",
+        "title": "Galaxy A37 8/256 Gray (SM-A376EZAGSOZ)",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a37",
+          "storage": "256",
+          "ram": "8",
+          "color": "gray",
+          "part": "sm-a376ezagsoz",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "ce627c8b25ef1a66b520ad3f",
+        "observationKey": "0f2322dd0a2f3c473f7b70c4",
+        "sha256": "d5bb8c2f7692fd71af1867e7750e95312596cb99a9aa642b790cfdb62145fe73",
+        "store": "MediaPark",
+        "seller": "Mediapark",
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a376e-a37-256gb-gray-34981",
+        "observedAt": "2026-12-02T22:45:48.714Z",
+        "title": "Smartfon Samsung Galaxy A37 256 GB Gray",
+        "specs": "Operativ xotira:8 GB",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a37",
+          "storage": "256",
+          "ram": "8",
+          "color": "gray",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 497.79669999999896,
+      "generatedTokens": 60,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "256",
+          "b": "256"
+        },
+        {
+          "field": "model",
+          "a": "a37",
+          "b": "a37"
+        },
+        {
+          "field": "color",
+          "a": "gray",
+          "b": "gray"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Galaxy A37 8/256 Gray (SM-A376EZAGSOZ)",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a37",
+              "quote": "A37"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        },
+        "b": {
+          "source": "Smartfon Samsung Galaxy A37 256 GB Gray\nOperativ xotira:8 GB",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a37",
+              "quote": "A37"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "256 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "Operativ xotira:8 GB"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "8/256",
+          "b": "256 GB",
+          "aValue": "256",
+          "bValue": "256"
+        },
+        {
+          "field": "model",
+          "a": "A37",
+          "b": "A37",
+          "aValue": "a37",
+          "bValue": "a37"
+        },
+        {
+          "field": "color",
+          "a": "Gray",
+          "b": "Gray",
+          "aValue": "gray",
+          "bValue": "gray"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "same"
+    },
+    {
+      "id": "7da99a78c07f32ac1ecb6883",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:52.714Z",
+      "a": {
+        "offerId": "2b97c5b06867684599e76677",
+        "observationKey": "be2278d1e1d4440df7fa5b6d",
+        "sha256": "59e18f7b2195bf746ca7fa7b22a5bec6659898a248360e041501109e6a203232",
+        "store": "MediaPark",
+        "seller": "Mediapark",
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-128gb-gray-34988",
+        "observedAt": "2026-12-02T22:45:48.077Z",
+        "title": "Smartfon Samsung Galaxy A57 128 GB Gray",
+        "specs": "Operativ xotira:8 GB",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "128",
+          "ram": "8",
+          "color": "gray",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "4919168414a2221663a71fde",
+        "observationKey": "6f650bb79a263103bda677fd",
+        "sha256": "e110371995474fc1bd2e092eb18ac3c802c409dacc97c1188fdf3d5e5d7dc695",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/11670-smartfon-samsung-galaxy-a57-8-128-gray-sm-a576bzaesoz",
+        "observedAt": "2026-12-02T22:45:48.557Z",
+        "title": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "128",
+          "ram": "8",
+          "color": "gray",
+          "part": "sm-a576bzaesoz",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 506.06059999999707,
+      "generatedTokens": 60,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "128",
+          "b": "128"
+        },
+        {
+          "field": "model",
+          "a": "A57",
+          "b": "A57"
+        },
+        {
+          "field": "color",
+          "a": "gray",
+          "b": "gray"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Smartfon Samsung Galaxy A57 128 GB Gray\nOperativ xotira:8 GB",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "128",
+              "quote": "128 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "Operativ xotira:8 GB"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        },
+        "b": {
+          "source": "Galaxy A57 8/128 Gray (SM-A576BZAESOZ)",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "128",
+              "quote": "8/128"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/128"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "128 GB",
+          "b": "8/128",
+          "aValue": "128",
+          "bValue": "128"
+        },
+        {
+          "field": "model",
+          "a": "A57",
+          "b": "A57",
+          "aValue": "a57",
+          "bValue": "a57"
+        },
+        {
+          "field": "color",
+          "a": "Gray",
+          "b": "Gray",
+          "aValue": "gray",
+          "bValue": "gray"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "same"
+    },
+    {
+      "id": "14e0aa6f05709e23e10786a9",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:52.199Z",
+      "a": {
+        "offerId": "a18d4a941658b14e3ee306fe",
+        "observationKey": "879382739311ce8ecefe9913",
+        "sha256": "c9c602bb92725b37bc0e7f133ee029437f768b83df6e41ef876172fc437fd43d",
+        "store": "MediaPark",
+        "seller": "Mediapark",
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-violet-34995",
+        "observedAt": "2026-12-02T22:45:47.362Z",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Violet",
+        "specs": "Operativ xotira:8 GB",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "violet",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "ae6782d7009b2d139ecd8836",
+        "observationKey": "8770cf1f2d235f9816bdf24f",
+        "sha256": "2c2fc9a973e69c99473c248e9d5adbde895e918688b3a468f7f4c23104286ebb",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/11663-smartfon-samsung-galaxy-a57-8-256-violet-sm-a576bzvfsoz",
+        "observedAt": "2026-12-02T22:45:47.738Z",
+        "title": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "violet",
+          "part": "sm-a576bzvfsoz",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 593.5504999999976,
+      "generatedTokens": 62,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "256",
+          "b": "256"
+        },
+        {
+          "field": "model",
+          "a": "a57",
+          "b": "a57"
+        },
+        {
+          "field": "color",
+          "a": "violet",
+          "b": "violet"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Smartfon Samsung Galaxy A57 256 GB Violet\nOperativ xotira:8 GB",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "256 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "Operativ xotira:8 GB"
+            },
+            "color": {
+              "value": "violet",
+              "quote": "Violet"
+            }
+          }
+        },
+        "b": {
+          "source": "Galaxy A57 8/256 Violet (SM-A576BZVFSOZ)",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256"
+            },
+            "color": {
+              "value": "violet",
+              "quote": "Violet"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "256 GB",
+          "b": "8/256",
+          "aValue": "256",
+          "bValue": "256"
+        },
+        {
+          "field": "model",
+          "a": "A57",
+          "b": "A57",
+          "aValue": "a57",
+          "bValue": "a57"
+        },
+        {
+          "field": "color",
+          "a": "Violet",
+          "b": "Violet",
+          "aValue": "violet",
+          "bValue": "violet"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "same"
+    },
+    {
+      "id": "c7db2dad211ec3eca7856041",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:51.594Z",
+      "a": {
+        "offerId": "11af115ad7ba00024c680864",
+        "observationKey": "b3f55be860ef47fcd5f3df6a",
+        "sha256": "84e6700079f551c4c837f35c2491045a3daa0d8f6f07efe69ccfd90e47517c61",
+        "store": "IDEA",
+        "seller": "IDEA",
+        "url": "https://idea.uz/uz/product/11753-smartfon-samsung-galaxy-a57-8-256-navy-sm-a576bdbfsoz",
+        "observedAt": "2026-12-02T22:45:47.057Z",
+        "title": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "navy",
+          "part": "sm-a576bdbfsoz",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "ad348f3d244da371217adaf7",
+        "observationKey": "094ccb2b291dc393cc799aa1",
+        "sha256": "2832c26e38304ddf919049d76a4900b515dd67e9cfab94676772add1ed5088a5",
+        "store": "MediaPark",
+        "seller": "Mediapark",
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-dark-blue-34993",
+        "observedAt": "2026-12-02T22:45:46.629Z",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Dark Blue",
+        "specs": "Operativ xotira:8 GB",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "navy",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 528.9383999999991,
+      "generatedTokens": 62,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "256",
+          "b": "256"
+        },
+        {
+          "field": "model",
+          "a": "a57",
+          "b": "a57"
+        },
+        {
+          "field": "color",
+          "a": "navy",
+          "b": "navy"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Galaxy A57 8/256 Navy (SM-A576BDBFSOZ)",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256"
+            },
+            "color": {
+              "value": "navy",
+              "quote": "Navy"
+            }
+          }
+        },
+        "b": {
+          "source": "Smartfon Samsung Galaxy A57 256 GB Dark Blue\nOperativ xotira:8 GB",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "256 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "Operativ xotira:8 GB"
+            },
+            "color": {
+              "value": "navy",
+              "quote": "A57 256 GB Dark Blue"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "8/256",
+          "b": "256 GB",
+          "aValue": "256",
+          "bValue": "256"
+        },
+        {
+          "field": "model",
+          "a": "A57",
+          "b": "A57",
+          "aValue": "a57",
+          "bValue": "a57"
+        },
+        {
+          "field": "color",
+          "a": "Navy",
+          "b": "A57 256 GB Dark Blue",
+          "aValue": "navy",
+          "bValue": "navy"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "same"
+    },
+    {
+      "id": "a880f3c70026ae67f86dcef4",
+      "promptVersion": "phone-pair-evidence-v2",
+      "validationVersion": "source-span-v2",
+      "runAt": "2026-12-02T22:45:51.052Z",
+      "a": {
+        "offerId": "b66d5b497425ad4dbf5adbdd",
+        "observationKey": "8e129dbf04956bf3bc4d6188",
+        "sha256": "16645c14768a7b11c14218c3433308872458c7f068b5ff373db2538021cbe6b2",
+        "store": "MediaPark",
+        "seller": "Mediapark",
+        "url": "https://mediapark.uz/uz/products/view/smartfon-samsung-sm-a576b-a57-256gb-gray-34994",
+        "observedAt": "2026-12-02T22:45:46.130Z",
+        "title": "Smartfon Samsung Galaxy A57 256 GB Gray",
+        "specs": "Operativ xotira:8 GB",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "gray",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "b": {
+        "offerId": "b88cdb452ec29190c50533a6",
+        "observationKey": "ad6b45901373dd713c397ea4",
+        "sha256": "7c99f353aacad312216765cc6ad03978087acb8ec48ab67baba4060ef927a1cc",
+        "store": "Asaxiy",
+        "seller": "ASAXIY",
+        "url": "https://asaxiy.uz/product/smartfon-samsung-galaxy-a57-8256-gb-gray",
+        "observedAt": "2026-12-02T22:45:45.684Z",
+        "title": "Samsung Galaxy A57 8/256 GB, Gray",
+        "specs": "",
+        "attributes": {
+          "brand": "samsung",
+          "model": "a57",
+          "storage": "256",
+          "ram": "8",
+          "color": "gray",
+          "condition": "new",
+          "type": "device"
+        }
+      },
+      "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+      "provider": "llama.cpp",
+      "fingerprint": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "milliseconds": 874.5080999999991,
+      "generatedTokens": 60,
+      "modelDecision": "same",
+      "modelEvidence": [
+        {
+          "field": "storage",
+          "a": "256",
+          "b": "256"
+        },
+        {
+          "field": "model",
+          "a": "A57",
+          "b": "A57"
+        },
+        {
+          "field": "color",
+          "a": "gray",
+          "b": "gray"
+        }
+      ],
+      "citedInput": {
+        "a": {
+          "source": "Smartfon Samsung Galaxy A57 256 GB Gray\nOperativ xotira:8 GB",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "256 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "Operativ xotira:8 GB"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        },
+        "b": {
+          "source": "Samsung Galaxy A57 8/256 GB, Gray",
+          "facts": {
+            "brand": {
+              "value": "samsung",
+              "quote": "Galaxy"
+            },
+            "model": {
+              "value": "a57",
+              "quote": "A57"
+            },
+            "storage": {
+              "value": "256",
+              "quote": "8/256 GB"
+            },
+            "ram": {
+              "value": "8",
+              "quote": "8/256 GB"
+            },
+            "color": {
+              "value": "gray",
+              "quote": "Gray"
+            }
+          }
+        }
+      },
+      "evidence": [
+        {
+          "field": "storage",
+          "a": "256 GB",
+          "b": "8/256 GB",
+          "aValue": "256",
+          "bValue": "256"
+        },
+        {
+          "field": "model",
+          "a": "A57",
+          "b": "A57",
+          "aValue": "a57",
+          "bValue": "a57"
+        },
+        {
+          "field": "color",
+          "a": "Gray",
+          "b": "Gray",
+          "aValue": "gray",
+          "bValue": "gray"
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "result": "same"
+    }
+  ]
+}
